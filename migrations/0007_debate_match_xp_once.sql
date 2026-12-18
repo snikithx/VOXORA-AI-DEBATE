@@ -1,0 +1,2 @@
+ALTER TABLE voxora_debates
+  ADD COLUMN IF NOT EXISTS xp_awarded_at TIMESTAMPTZ;
