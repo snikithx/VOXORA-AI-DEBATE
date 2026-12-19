@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-label="Christmas night sky with moon, sleigh, snowy mountains, pine forest and village">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#08294e"/><stop offset=".58" stop-color="#14558b"/><stop offset="1" stop-color="#2878ad"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#fff"/><stop offset=".78" stop-color="#edf6ff"/><stop offset="1" stop-color="#c8e4ff"/></radialGradient>
+ <linearGradient id="snow" x2="0" y2="1"><stop stop-color="#9dc7f4"/><stop offset="1" stop-color="#477dbb"/></linearGradient>
+ <linearGradient id="roof" x2="0" y2="1"><stop stop-color="#b9a8ff"/><stop offset="1" stop-color="#6e66b8"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1600" height="620" fill="url(#sky)"/>
+<g fill="#d9edff" opacity=".8"><circle cx="130" cy="80" r="2"/><circle cx="280" cy="145" r="2"/><circle cx="460" cy="62" r="2"/><circle cx="1050" cy="80" r="2"/><circle cx="1300" cy="140" r="2"/><circle cx="1460" cy="70" r="2"/><circle cx="890" cy="190" r="2"/><circle cx="1160" cy="35" r="2"/></g>
+<circle cx="800" cy="260" r="174" fill="#d9edff" opacity=".24" filter="url(#glow)"/><circle cx="800" cy="260" r="148" fill="url(#moon)"/>
+<g fill="#d6e8f7" opacity=".45"><circle cx="742" cy="210" r="14"/><circle cx="852" cy="294" r="21"/><circle cx="830" cy="175" r="9"/><circle cx="740" cy="325" r="11"/></g>
+<!-- Santa sleigh and reindeer silhouette -->
+<g fill="#071a35" stroke="#071a35" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M570 250 Q620 230 658 245 L682 265 Q650 280 610 274 L575 266Z"/><path d="M580 276 Q630 294 672 277 M602 281 Q620 306 653 299" fill="none" stroke-width="5"/>
+ <path d="M678 254 Q715 222 750 234 Q766 240 779 259 M742 235 L753 209 L765 230 M750 239 L776 220" fill="none" stroke-width="7"/>
+ <path d="M790 245 Q827 214 858 229 Q875 239 885 258 M850 229 L860 204 L872 224 M857 235 L884 218" fill="none" stroke-width="7"/>
+ <path d="M895 249 Q930 219 958 231 Q975 239 984 259 M950 232 L960 208 L971 229 M958 237 L985 220" fill="none" stroke-width="7"/>
+ <path d="M711 263 L700 296 M739 260 L750 294 M826 257 L815 292 M851 258 L866 292 M929 259 L920 291 M953 259 L968 290" fill="none" stroke-width="7"/>
+ <path d="M686 253 Q780 206 1000 245" fill="none" stroke-width="4"/>
+</g>
+<path d="M0 440 L180 350 280 410 420 330 550 420 680 360 800 430 930 345 1060 425 1190 355 1330 430 1470 340 1600 415 V620 H0Z" fill="#477ebd"/>
+<path d="M0 500 L210 430 350 485 520 420 690 495 870 420 1030 490 1220 425 1400 500 1600 420 V620 H0Z" fill="url(#snow)"/>
+<g fill="#08284a"><path d="M40 570l45-130 45 130h-24l24 50H16l24-50z"/><path d="M1450 570l55-180 55 180h-28l28 50h-138l28-50z"/><path d="M1270 570l40-130 40 130h-22l22 50h-102l22-50z"/><path d="M220 570l36-115 36 115h-18l18 50h-90l18-50z"/><path d="M1100 575l45-150 45 150h-22l22 45h-112l22-45z"/></g>
+<g fill="#0d365c"><path d="M330 575l28-100 28 100h-14l14 40h-70l14-40z"/><path d="M1010 575l30-108 30 108h-15l15 40h-80l15-40z"/><path d="M1370 575l28-100 28 100h-14l14 40h-70l14-40z"/></g>
+<!-- village -->
+<g stroke="#263c76" stroke-width="7">
+ <g><path d="M365 520l75-65 76 65v100H365z" fill="#aaa6ec"/><path d="M350 522l90-83 91 83" fill="none" stroke="url(#roof)" stroke-width="20"/><path d="M420 620v-62h36v62" fill="#263c76"/><circle cx="390" cy="550" r="11" fill="#ffcf86" stroke="none"/><circle cx="485" cy="550" r="11" fill="#ffcf86" stroke="none"/></g>
+ <g><path d="M535 490l86-75 86 75v130H535z" fill="#e9a6b9"/><path d="M515 493l106-96 106 96" fill="none" stroke="url(#roof)" stroke-width="21"/><path d="M592 620v-78h48v78" fill="#253a75"/><circle cx="570" cy="525" r="12" fill="#ffcf86" stroke="none"/><circle cx="672" cy="525" r="12" fill="#ffcf86" stroke="none"/></g>
+ <g><path d="M720 510l85-75 85 75v110H720z" fill="#f3c27e"/><path d="M700 512l105-96 105 96" fill="none" stroke="url(#roof)" stroke-width="21"/><path d="M784 620v-70h42v70" fill="#253a75"/><circle cx="755" cy="540" r="12" fill="#ffcf86" stroke="none"/><circle cx="855" cy="540" r="12" fill="#ffcf86" stroke="none"/></g>
+ <g><path d="M920 530l78-68 78 68v90H920z" fill="#9db6f0"/><path d="M902 532l96-86 96 86" fill="none" stroke="url(#roof)" stroke-width="20"/><path d="M978 620v-60h40v60" fill="#253a75"/><circle cx="952" cy="555" r="11" fill="#ffcf86" stroke="none"/><circle cx="1045" cy="555" r="11" fill="#ffcf86" stroke="none"/></g>
+ <g><path d="M1110 535l78-68 78 68v85h-156z" fill="#d5a6e8"/><path d="M1092 537l96-86 96 86" fill="none" stroke="url(#roof)" stroke-width="20"/><path d="M1170 620v-58h38v58" fill="#253a75"/><circle cx="1140" cy="558" r="11" fill="#ffcf86" stroke="none"/><circle cx="1235" cy="558" r="11" fill="#ffcf86" stroke="none"/></g>
+</g>
+<g fill="#f7fbff" opacity=".8"><circle cx="160" cy="250" r="3"/><circle cx="300" cy="190" r="4"/><circle cx="1200" cy="220" r="3"/><circle cx="1380" cy="300" r="4"/><circle cx="1080" cy="150" r="3"/></g>
+</svg>
