@@ -1,0 +1,111 @@
+/* Restored VOXORA Voice Coach styling. Keep scoped to voice coach components. */
+.voice-hero{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 32px;border:1px solid #a78bfa44;border-radius:20px;background:linear-gradient(115deg,#261d45,#151322 72%);margin:20px 0}
+.voice-kicker{font-size:10px;letter-spacing:.16em;color:#c9b5ff;font-weight:800}
+.voice-hero h2{font:700 clamp(22px,3vw,32px) var(--font-display);margin:9px 0}
+.voice-hero p{max-width:650px;color:var(--muted);font-size:13px;line-height:1.65}
+.voice-hero-icon{width:100px;height:100px;flex:0 0 100px;border-radius:28px;display:grid;place-items:center;background:linear-gradient(145deg,#a78bfa,#ff5fa2);color:#180f2a;font-size:56px;box-shadow:0 12px 45px #a78bfa33}
+.voice-option-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:18px 0 26px}
+.voice-option-card{min-height:185px;padding:20px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:9px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#1d1a2e,#13111e);color:var(--ink);cursor:pointer}
+.voice-option-card:hover{border-color:#a78bfa99;transform:translateY(-2px)}
+.voice-option-card>span{font-size:25px;color:#c7b3ff}
+.voice-option-card b{font:700 17px var(--font-display)}
+.voice-option-card small{color:var(--muted);font-size:12px;line-height:1.5}
+.voice-option-card strong{margin-top:auto;color:#d5c4ff;font-size:10px;letter-spacing:.08em}
+.voice-progress-shortcut{margin:4px 0 8px}
+.voice-view{margin:22px 0;padding:22px;border:1px solid var(--line);border-radius:17px;background:#151322}
+.voice-view[hidden]{display:none}
+.voice-section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:17px}
+.voice-section-head h2{font:700 23px var(--font-display);margin:5px 0}
+.voice-section-head p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}
+.voice-practice-row{display:flex;gap:10px;align-items:center;margin:14px 0}
+.voice-practice-row select,.voice-debate-config select{width:100%;min-width:0;padding:12px;border:1px solid #38324f;border-radius:10px;background:#0e0d18;color:white}
+.voice-practice-row select{max-width:560px}
+.voice-prompt{padding:18px;border:1px solid #a78bfa44;border-radius:12px;background:#a78bfa0c;font:600 17px/1.5 var(--font-display);color:#eee7ff;margin:10px 0}
+.voice-prompt-choices{display:grid;gap:8px;margin:12px 0}
+.voice-prompt-choice{width:100%;text-align:left;padding:12px 14px;border:1px solid #ffffff20;border-radius:10px;background:#100f1a;color:#e8e1f5;cursor:pointer}
+.voice-prompt-choice:hover,.voice-prompt-choice.selected{border-color:#5de4e8;background:#123034;color:#c9fffb}
+.voice-record-panel{margin-top:16px;padding:18px;border:1px solid #ffffff16;border-radius:14px;background:#100f1a}
+.voice-record-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}
+.voice-record-top strong{font:700 17px var(--font-display);color:#fff;font-variant-numeric:tabular-nums}
+.voice-wave{height:62px;display:flex;align-items:center;justify-content:center;gap:5px;margin:10px 0 14px;border-radius:10px;background:radial-gradient(ellipse,#a78bfa15,transparent 70%)}
+.voice-wave i{width:4px;height:12px;border-radius:5px;background:linear-gradient(#5de4e8,#a78bfa);opacity:.55}
+.voice-wave.is-live i{animation:voicePulse .8s ease-in-out infinite alternate}
+.voice-wave.is-live i:nth-child(3n){animation-delay:.2s}.voice-wave.is-live i:nth-child(2n){animation-delay:.4s}
+@keyframes voicePulse{to{height:45px;opacity:1}}
+.voice-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.voice-controls button{min-height:40px}
+.voice-controls .text-btn{border:1px solid #a78bfa55;border-radius:9px;padding:10px 12px;background:#211a35;color:#e1d6ff}
+.voice-controls button:disabled{opacity:.45;cursor:not-allowed}
+.voice-record-panel textarea{width:100%;min-height:110px;padding:13px;border:1px solid #38324f;border-radius:11px;background:#0b0a14;color:white;resize:vertical;line-height:1.6}
+.voice-record-panel>.primary{margin-top:12px}
+.voice-status{min-height:22px;color:#bcb6ce;font-size:12px;line-height:1.5;margin:9px 0}
+.voice-preferences{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(2,minmax(150px,1fr)) auto;gap:12px;align-items:end;padding:15px;margin:14px 0 20px;border:1px solid #a78bfa44;border-radius:13px;background:#a78bfa0b}
+.voice-preferences>div p{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
+.voice-preferences label{display:grid;gap:6px;color:#c8b9e9;font-size:9px;font-weight:800;letter-spacing:.08em}
+.voice-preferences select{width:100%;min-width:0;padding:10px;border:1px solid #38324f;border-radius:9px;background:#0e0d18;color:white}
+.voice-preferences>small{grid-column:1/-1;color:var(--muted);font-size:10px;line-height:1.5}
+.voice-preferences button{min-height:39px;white-space:nowrap}
+.voice-debate-config{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.voice-debate-config label{display:grid;gap:7px;color:#b8a8e5;font-size:9px;font-weight:800;letter-spacing:.1em}
+.voice-live-transcript{max-height:360px;overflow:auto;display:grid;gap:9px;margin-top:15px}
+.voice-transcript-item{padding:12px;border:1px solid #ffffff14;border-radius:10px;background:#ffffff06}
+.voice-transcript-item b{display:block;color:#c9b5ff;font-size:10px;letter-spacing:.1em;margin-bottom:5px}
+.voice-transcript-item p{margin:0;color:#eee9fa;font-size:12px;line-height:1.6;white-space:pre-wrap}
+.voice-empty,.voice-disclosure{font-size:11px;line-height:1.6;color:var(--muted)}
+.voice-disclosure{margin-top:14px;padding:12px;border:1px solid #ffd16633;border-radius:10px;background:#ffd16609}
+.voice-disclosure strong{color:#ffe1a1}
+.voice-turn-pill{padding:8px 12px;border:1px solid #5de4e866;border-radius:99px;background:#5de4e811;color:#aaf3ef;font-size:10px;font-weight:800;letter-spacing:.1em}
+.voice-scoreboard{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:16px 0;padding:16px;border:1px solid #a78bfa44;border-radius:14px;background:#100f1a;text-align:center}
+.voice-scoreboard>div:not(.voice-score-vs){display:grid;gap:5px}
+.voice-scoreboard small{font-size:9px;letter-spacing:.1em;color:var(--muted)}
+.voice-scoreboard b{font:700 30px var(--font-display);color:#e8dcff}
+.voice-scoreboard span{font-size:10px;color:#c8bddf}
+.voice-score-vs{font-size:9px;font-weight:800;letter-spacing:.1em;color:#a78bfa}
+.voice-round-results{display:grid;gap:8px;margin:14px 0}
+.voice-round-result,.voice-final-verdict{padding:12px;border:1px solid var(--line);border-radius:10px;background:#100f1a}
+.voice-round-result{display:grid;grid-template-columns:auto auto;gap:6px 12px;align-items:center}
+.voice-round-result b{font-size:11px}.voice-round-result strong{font-size:10px;text-align:right}
+.voice-round-result small{grid-column:1/-1;color:var(--muted);font-size:11px;line-height:1.5}
+.voice-round-result .player-win{color:#75e5bd}.voice-round-result .opponent-win{color:#ff9cab}
+.voice-final-verdict{border-color:#a78bfa88;background:#a78bfa12;margin-bottom:10px}
+.voice-final-verdict>b{font:700 16px var(--font-display);color:#e9ddff}
+.voice-final-verdict p{font-size:12px;line-height:1.6;color:#d8d0e8}
+.voice-final-verdict small{font-size:10px;color:#bdb2d5}
+.voice-progress-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.voice-progress-stat{padding:16px;border:1px solid var(--line);border-radius:12px;background:#100f1a}
+.voice-progress-stat small{display:block;color:var(--muted);font-size:9px;letter-spacing:.1em}
+.voice-progress-stat b{display:block;margin-top:6px;font:700 24px var(--font-display)}
+.voice-history-chart{display:flex;align-items:flex-end;gap:10px;min-height:150px;padding:18px;border:1px solid var(--line);border-radius:12px;background:#100f1a}
+.voice-chart-col{flex:1;min-width:0;display:grid;align-items:end;gap:7px;text-align:center}
+.voice-chart-bar{width:100%;min-height:4px;border-radius:6px 6px 2px 2px;background:linear-gradient(0deg,#7559ca,#5de4e8)}
+.voice-chart-col b{font-size:11px}.voice-chart-col small{font-size:9px;color:var(--muted)}
+.voice-history-list{display:grid;gap:9px;margin-top:14px}
+.voice-history-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:11px;background:#100f1a}
+.voice-history-row b{display:block;font-size:12px}.voice-history-row small{color:var(--muted);font-size:10px}
+.voice-history-row strong{font:700 20px var(--font-display);color:#cdbaff}
+.voice-delete-all{margin-top:16px;color:#ff9cab}
+.assessment-hero{display:flex;align-items:center;gap:20px;padding:20px;border:1px solid #a78bfa44;border-radius:14px;background:#a78bfa0b}
+.assessment-score{width:110px;height:110px;flex:0 0 110px;border-radius:50%;display:grid;place-items:center;align-content:center;border:7px solid #a78bfa;background:#171426}
+.assessment-score b{font:700 31px var(--font-display)}.assessment-score small{font-size:9px;color:var(--muted)}
+.assessment-hero p{color:var(--muted);font-size:12px;line-height:1.6}
+.assessment-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:13px 0}
+.assessment-metric{padding:13px;border:1px solid var(--line);border-radius:11px;background:#100f1a}
+.assessment-metric b{display:block;font:700 20px var(--font-display)}.assessment-metric small{color:var(--muted);font-size:9px}
+.assessment-bar{height:6px;margin-top:8px;border-radius:9px;background:#ffffff16;overflow:hidden}
+.assessment-bar i{display:block;height:100%;background:linear-gradient(90deg,#a78bfa,#5de4e8)}
+.assessment-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.assessment-detail{padding:15px;border:1px solid var(--line);border-radius:12px;background:#100f1a}
+.assessment-detail h3{font:700 14px var(--font-display);margin:0 0 9px}
+.assessment-detail ul{margin:0;padding-left:18px;color:#d4cfe0;font-size:11px;line-height:1.7}
+.assessment-detail p{font-size:11px;color:#d4cfe0;line-height:1.7}
+.assessment-recommendations{padding:16px;border:1px solid #5de4e855;border-radius:12px;background:#5de4e809}
+.assessment-recommendations h3{margin:0 0 9px;font:700 15px var(--font-display)}
+.assessment-recommendations li{font-size:12px;line-height:1.7;color:#d8f7f4}
+.voice-click-hint{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border:1px solid #5de4e8aa;border-radius:999px;background:linear-gradient(110deg,#12363b,#24183d);color:#aaf7f3;font-size:10px;font-weight:900;letter-spacing:.12em;white-space:nowrap;box-shadow:0 0 14px #5de4e833;animation:voiceHintBlink 1.15s ease-in-out infinite;cursor:pointer}
+.voice-click-hint span{font-size:14px;line-height:1}
+.voice-click-hint:hover{filter:brightness(1.2);transform:translateY(-1px)}
+@keyframes voiceHintBlink{0%,100%{opacity:1;box-shadow:0 0 14px #5de4e855}50%{opacity:.42;box-shadow:0 0 3px #5de4e822}}
+.voice-status[data-confidence="low"]{color:#ffd58b}
+@media(max-width:950px){.voice-preferences{grid-template-columns:1fr 1fr}.voice-preferences>div,.voice-preferences>small{grid-column:1/-1}.voice-option-grid{grid-template-columns:1fr 1fr}.voice-debate-config{grid-template-columns:1fr 1fr}.assessment-metrics{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.voice-hero{padding:20px;gap:10px}.voice-hero-icon{width:60px;height:60px;flex-basis:60px;font-size:32px;border-radius:18px}.voice-hero h2{font-size:22px}.voice-option-grid{grid-template-columns:1fr}.voice-option-card{min-height:145px}.voice-view{padding:15px}.voice-practice-row{align-items:stretch;flex-direction:column}.voice-practice-row select{max-width:none}.voice-preferences{grid-template-columns:1fr}.voice-preferences>div,.voice-preferences>small{grid-column:1}.voice-debate-config{grid-template-columns:1fr 1fr}.voice-controls button{flex:1 1 auto}.voice-progress-stats{grid-template-columns:1fr 1fr}.assessment-hero{align-items:flex-start}.assessment-score{width:82px;height:82px;flex-basis:82px;border-width:5px}.assessment-score b{font-size:24px}.assessment-metrics{grid-template-columns:1fr 1fr}.assessment-detail-grid{grid-template-columns:1fr}.voice-history-row{align-items:flex-start}.voice-section-head{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.voice-click-hint,.voice-wave.is-live i{animation:none!important}}

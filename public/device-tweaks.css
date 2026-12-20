@@ -1,0 +1,26 @@
+/* Desktop: blinking "Use my topic" button until it is clicked. */
+@keyframes vxBlink{0%,100%{box-shadow:0 0 0 0 #5de4e800,0 0 8px #5de4e855;background:#123034;color:#a9f5f0;border-color:#5de4e8}50%{box-shadow:0 0 0 5px #5de4e833,0 0 22px #5de4e8aa;background:#1d5a60;color:#fff;border-color:#9ff7f3}}
+html.vx-desktop #useCustomTopic.vx-blink{border:1px solid #5de4e8;border-radius:9px;animation:vxBlink 1s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){html.vx-desktop #useCustomTopic.vx-blink{animation:none;box-shadow:0 0 0 3px #5de4e8aa;background:#1d5a60;color:#fff}}
+
+.you-tag{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:linear-gradient(135deg,#a78bfa,#ff5fa2);color:#fff;font:800 10px 'Space Grotesk',sans-serif;letter-spacing:.12em;vertical-align:middle}
+/* Mobile only: fit to screen, no zoom, no sideways scrolling. */
+html.vx-mobile,html.vx-mobile body{max-width:100%;overflow-x:hidden;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html.vx-mobile input,html.vx-mobile textarea,html.vx-mobile select{font-size:16px!important}
+html.vx-mobile img,html.vx-mobile video,html.vx-mobile iframe,html.vx-mobile canvas,html.vx-mobile svg{max-width:100%}
+html.vx-mobile .page,html.vx-mobile main,html.vx-mobile table{max-width:100%}
+html.vx-mobile table{display:block;overflow-x:auto}
+/* Mobile only: lighter rendering. */
+html.vx-mobile body{background-attachment:scroll!important}
+html.vx-mobile .device-tip-overlay,html.vx-mobile .shield-overlay,html.vx-mobile .tutorial-welcome-overlay{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html.vx-mobile .portal-stars,html.vx-mobile .christmas-snow{display:none!important}
+html.vx-mobile body[data-theme]:after{display:none!important}
+html.vx-mobile img{image-rendering:auto}
+/* Mobile: stop the always-running GPU-heavy animations and blur so scrolling and typing stay smooth. */
+html.vx-mobile .battle-portal:before{animation:none!important}
+html.vx-mobile .portal-ring,html.vx-mobile .portal-rival .portal-ring,html.vx-mobile .portal-rival .portal-ring img,html.vx-mobile .portal-vs,html.vx-mobile .portal-loading i{animation:none!important}
+html.vx-mobile .portal-battle-mount .battle-rival,html.vx-mobile .portal-battle-mount .scoreboard,html.vx-mobile .portal-battle-mount .debate-panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html.vx-mobile .confetti-piece:nth-child(n+16){display:none!important}
+html.vx-mobile .result-sparkle{animation:none!important}
+html.vx-mobile *{-webkit-tap-highlight-color:transparent}
+html.vx-mobile .demo-video{content-visibility:auto}

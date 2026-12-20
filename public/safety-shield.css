@@ -1,0 +1,44 @@
+/* VOXORA Safety Shield - matches the dark theme (cyan highlights, purple accents). Uses theme variables. */
+.shield-chip{position:relative;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:8px;border-radius:50%;border:1px solid #5de4e855;background:#5de4e812;color:var(--cyan,#5de4e8);cursor:help;vertical-align:middle;letter-spacing:0;text-transform:none}
+.shield-chip svg{width:13px;height:13px}
+.shield-chip:hover,.shield-chip:focus-visible{background:#5de4e826;box-shadow:0 0 12px #5de4e844;outline:none}
+.shield-chip::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 9px);left:0;width:max-content;max-width:min(250px,calc(100vw - 56px));padding:9px 11px;border-radius:10px;background:#1b1730;border:1px solid #a78bfa66;color:#e9e3ff;font:500 11px/1.45 var(--font-body,sans-serif);text-align:left;white-space:normal;opacity:0;pointer-events:none;transition:opacity .15s;z-index:40;box-shadow:0 10px 30px #0008}
+.shield-chip:hover::after,.shield-chip:focus-visible::after{opacity:1}
+.shield-foot{display:inline-flex;align-items:center;gap:2px}.shield-foot .shield-chip{margin-left:0;margin-right:8px}
+
+.shield-inline{margin:10px 0 2px;padding:12px 14px;border:1px solid #ff5fa266;border-left:3px solid var(--pink,#ff5fa2);border-radius:11px;background:linear-gradient(110deg,#2a1530cc,#151322);color:#f3e9ff;font-size:12px;line-height:1.55;animation:shieldIn .22s ease-out}
+.shield-inline.is-support{border-color:#5de4e877;border-left-color:var(--cyan,#5de4e8);background:linear-gradient(110deg,#102b33cc,#151322)}
+.shield-inline.is-info{border-color:#a78bfa77;border-left-color:var(--violet,#a78bfa);background:linear-gradient(110deg,#221a3ccc,#151322)}
+.shield-inline-head{display:flex;align-items:center;gap:7px;color:var(--cyan,#5de4e8);font-size:10px;letter-spacing:.14em}
+.shield-inline-head b{font-weight:800}
+.shield-inline-msg{margin:7px 0 0;font-weight:600}
+.shield-inline-hint{margin:5px 0 0;color:#bdb6d3}
+.shield-inline-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.shield-inline-actions button{padding:7px 11px;border-radius:8px;border:1px solid #a78bfa77;background:#a78bfa1a;color:#e5dcff;font-size:10px;font-weight:800;letter-spacing:.08em}
+.shield-inline-actions button:hover{background:#a78bfa33}
+
+.shield-overlay{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:20px;background:rgba(5,4,12,.8);backdrop-filter:blur(8px)}
+.shield-overlay[hidden]{display:none}
+.shield-card{width:min(100%,470px);padding:26px 26px 22px;border:1px solid #ff5fa277;border-radius:20px;background:linear-gradient(155deg,#241a3a,#11101b 74%);box-shadow:0 24px 90px #000a,0 0 60px #ff5fa222;animation:shieldPop .28s cubic-bezier(.2,1.3,.4,1)}
+.shield-card.is-support{border-color:#5de4e877;box-shadow:0 24px 90px #000a,0 0 60px #5de4e222}
+.shield-card-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.shield-badge{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(140deg,#5de4e830,#a78bfa30);border:1px solid #5de4e866;color:var(--cyan,#5de4e8);flex:0 0 46px}
+.shield-card-head small{display:block;color:var(--cyan,#5de4e8);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.shield-card-head h2{margin:5px 0 0;font:700 23px/1.15 var(--font-display,sans-serif);color:#fff}
+.shield-pill{display:inline-block;padding:4px 12px;border-radius:99px;background:#ff5fa224;border:1px solid #ff5fa277;color:#ff9bc4;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+#shieldBody p{margin:0 0 11px;color:#e4def4;font-size:14px;line-height:1.65}
+#shieldBody .shield-guide{color:#bdb6d3;font-size:13px}
+.shield-suggest{margin:4px 0 6px;padding:11px 13px;border-radius:12px;background:#5de4e810;border:1px dashed #5de4e855}
+.shield-suggest small{color:var(--cyan,#5de4e8);font-size:9px;font-weight:800;letter-spacing:.14em}
+.shield-suggest p{margin:5px 0 0!important;font-size:13px!important;color:#d9f6f6!important}
+.shield-resources{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:6px}
+.shield-resources li{display:flex;justify-content:space-between;gap:12px;padding:8px 11px;border-radius:9px;background:#5de4e80d;border:1px solid #5de4e833;font-size:12px;color:#cfeff0}
+.shield-resources b{color:#fff;text-align:right}
+.shield-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}
+.shield-primary{min-width:170px;min-height:44px}
+.shield-secondary{color:#d6c8ff;font-weight:700}
+.shield-actions .primary:focus-visible,.shield-actions .text-btn:focus-visible,.shield-inline-actions button:focus-visible{outline:2px solid var(--cyan,#5de4e8);outline-offset:2px}
+@keyframes shieldPop{from{opacity:0;transform:translateY(14px) scale(.95)}to{opacity:1;transform:none}}
+@keyframes shieldIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media(max-width:560px){.shield-card{padding:22px 18px}.shield-primary{width:100%}.shield-actions{flex-direction:column;align-items:stretch}.shield-chip::after{max-width:calc(100vw - 64px)}}
+@media(prefers-reduced-motion:reduce){.shield-card,.shield-inline{animation:none}}

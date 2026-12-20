@@ -1,0 +1,2 @@
+ALTER TABLE voxora_feedback ADD COLUMN IF NOT EXISTS show_publicly BOOLEAN NOT NULL DEFAULT false;
+CREATE INDEX IF NOT EXISTS voxora_feedback_public_created ON voxora_feedback(created_at DESC) WHERE show_publicly = true;
